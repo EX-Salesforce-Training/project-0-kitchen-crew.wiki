@@ -15,6 +15,6 @@ We are also keeping security and UI implementations in mind.
 No roadblocks to report.
 
 # 7/1/21
-Kitchen Crew members have been working on Project 0 -- namely creating objects, fields & relationships, as well as designing data access security.
+Kitchen Crew members have been working on Project 0 -- namely creating objects, fields & relationships, as well as designing data access security all within Salesforce.
 
 No problems to report.
