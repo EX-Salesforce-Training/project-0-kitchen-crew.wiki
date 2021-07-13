@@ -4,3 +4,10 @@ Referencing the posted lecture notes proved to be helpful for reiterating the po
 It was also worth noting that the Testing Apex Triggers topics on Trailhead were nice to do, because not only do they prepare us for the next topic, but also helps reinforce our knowledge about Apex Triggers, SOQL and DML.
 
 No roadblocks to report at this time.
+
+# 7/13/21
+We are still focusing on working with and implementing Apex triggers in our projects, even if they are basic at the moment.
+More work on Project 0 is being made, specifically with making sure the requirements are being met. Going back to the basics of Salesforce is 
+useful for ensuring we have a well-rounded knowledge of how each piece of our project interacts with one another. Revisiting these parts is important because it reminds us to keep the user experience in mind when designing more complicated pieces of the application.
+Roadblocks have occurred with triggers and how to technically write what we want to achieve. 
+Bringing the business requirement to a technical implementation is the challenge.
