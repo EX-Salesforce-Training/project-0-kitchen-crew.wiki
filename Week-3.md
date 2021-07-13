@@ -7,8 +7,7 @@ No roadblocks to report at this time.
 
 # 7/13/21
 We are still focusing on working with and implementing Apex triggers in our projects, even if they are basic at the moment.
-More work on Project 0 is being made, specifically with making sure the requirements are being met. Going back to the basics of Salesforce is 
-useful for ensuring we have a well-rounded knowledge of how each piece of our project interacts with one another. Revisiting these parts is important because it reminds us to keep the user experience in mind when designing more complicated pieces of the application.
+Other work on Project 0 is being made and kept up-to-date as well, specifically with making sure the requirements are being met. Part of this requires going back to the basics of Salesforce and ensuring we have a well-rounded knowledge of how each piece of our project interacts with one another. Revisiting the fundamentals is important because it reminds us to keep the user experience in mind when designing more complicated pieces of the application on top.
 
 Roadblocks have occurred with triggers and how to technically write what we want to achieve. 
 Bringing the business requirement to a technical implementation is the challenge.
