@@ -17,4 +17,4 @@ Since the last standup some of us have been working on presentation slides for P
 Sometimes it is necessary to go back and change earlier parts of the project -- this is something we've had to do on occasion depending on what is being implemented and how it integrates with previous features.
 More trailhead exercises have been completed as usual.
 
-As far as roadblocks, one of our team members has been experiencing issues trying switch to our repo from another team.
+As far as roadblocks, one of our team members has been experiencing issues trying switch to our repo from another team, however this was recently resolved.
