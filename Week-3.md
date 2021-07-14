@@ -11,3 +11,10 @@ Other work on Project 0 is being made and kept up-to-date as well, specifically 
 
 Roadblocks have occurred with triggers and how to technically write what we want to achieve. 
 Bringing the business requirement to a technical implementation is the challenge.
+
+# 7/14/21
+Since the last standup some of us have been working on presentation slides for Project 0, and also working on triggers for Project 0. 
+Sometimes it is necessary to go back and change earlier parts of the project -- this is something we've had to do on occasion depending on what is being implemented and how it integrates with previous features.
+More trailhead exercises have been completed as usual.
+
+As far as roadblocks, one of our team members has been experiencing issues trying switch to our repo from another team.
