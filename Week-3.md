@@ -18,3 +18,9 @@ Sometimes it is necessary to go back and change earlier parts of the project -- 
 More trailhead exercises have been completed as usual.
 
 As far as roadblocks, one of our team members has been experiencing issues trying switch to our repo from another team, however this was recently resolved.
+
+# 7/15/21
+As the deadline for Project 0 is coming up, more work is being put into our Project 0 to prepare for its showcase. We are also studying the latest Apex Testing Framework material, not only for QC and exams but also because we will be integrating triggers and their tests in our projects. 
+Having more hands-on experience with both declarative and imperative sides of Salesforce has been crucial for helping our confidence and familiarity, and makes concepts on the project and the new material much more accessible.
+
+One of us experienced a roadblock while trying to install a package in a Trailhead playground, however this can be resolved by making a new playground for a fresh install.
