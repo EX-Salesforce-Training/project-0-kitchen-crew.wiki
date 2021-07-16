@@ -29,4 +29,4 @@ One of us experienced a roadblock while trying to install a package in a Trailhe
 Yesterday we began discussing methods for studying for next week's exams, while also maintaining progress on P0. With only 5 days until presentation, there is still a considerable amount of work to be done. Specifically with triggers, Apex testing, and process automation. Best practices are also being kept in mind while writing these for our projects. Keeping one trigger, one process per object, testing for single, bulk, positive and negative cases. Earning more Trailhead badges and reviewing lecture notes prove to be extremely helpful as far as practice.
 When testing, we sometimes had to reference the Apex Developer Guide as supplemental help.
 
-No major roadblocks to speak of, other than some bugs that may have occurred while testing triggers and validation rules.
+No major roadblocks to speak of, other than some bugs that we may have encountered while testing triggers and validation rules.
