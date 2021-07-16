@@ -24,3 +24,9 @@ As the deadline for Project 0 is coming up, more work is being put into our Proj
 Having more hands-on experience with both declarative and imperative sides of Salesforce has been crucial for helping our confidence and familiarity, and makes concepts on the project and the new material much more accessible.
 
 One of us experienced a roadblock while trying to install a package in a Trailhead playground, however this can be resolved by making a new playground for a fresh install.
+
+# 7/16/21
+Yesterday we began discussing methods for studying for next week's exams, while also maintaining progress on P0. With only 5 days until presentation, there is still a considerable amount of work to be done. Specifically with triggers, Apex testing, and process automation. Best practices are also being kept in mind while writing these for our projects. Keeping one trigger, one process per object, testing for single, bulk, positive and negative cases. Earning more Trailhead badges and reviewing lecture notes prove to be extremely helpful as far as practice.
+When testing, we sometimes had to reference the Apex Developer Guide as supplemental help.
+
+No major roadblocks to speak of, other than some bugs that may have occurred while testing triggers and validation rules.
