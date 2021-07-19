@@ -30,3 +30,11 @@ Yesterday we began discussing methods for studying for next week's exams, while 
 When testing, we sometimes had to reference the Apex Developer Guide as supplemental help.
 
 No major roadblocks to speak of, other than some bugs that we may have encountered while testing triggers and validation rules.
+
+# 7/19/21 - Sprint Retrospective
+The previous sprint was challenging due to different factors. The time crunch combined with the requirements for Project0 put pressure on us to complete as much as possible while also keeping up with the newest Salesforce training. The results of this forced us to break old habits and form new and more efficient ways to work and study. We generally stuck to our standard methods of studying -- using Trailhead alongside referencing the slides to have a combination of both hands-on work and theory. It was admittedly difficult having to prioritize and designate time for our projects and evaluations. At times, it felt like we did a lot of work for our projects, but at the same time didn't make much progress.
+
+Our roadblocks pertained to the challenges we faced regarding deadlines for Project0.
+
+We have also decided to switch Scrum Masters for the next sprint.
+Milan will be the next Scrum Master after Evan.
