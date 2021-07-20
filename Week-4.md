@@ -9,8 +9,8 @@ Milan: Built out some triggers along with some tests although still have to get 
 Jawad: Went for a deep dive for security and triggers. Had a roadblock with the user licence but the team helped me figure it out. Getting started with Flows and Processes and testing. A partial roadblock might be setting up proper tests or doing specific complex actions with flows and processes
 
 
-Rafael:
-
+Rafael: Worked on testing, and workflows over the weekend. Had a minor roadblock when getting into the testing for the triggers that he wrote.
+ 
 
 
 7/20
