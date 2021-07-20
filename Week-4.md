@@ -1,6 +1,6 @@
 7/19
 
-Evan: 
+Evan: Finished validation rules over the weekend, also started triggers and added process automation to the backlog. roadblock was mostly due to time crunch and needing to split time between working on Project0 and studying new material
 
 
 Milan: 
