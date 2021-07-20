@@ -1,0 +1,33 @@
+7/19
+
+Evan: 
+
+
+Milan: 
+
+
+Jawad: 
+
+
+Rafael:
+
+
+
+7/20
+
+Evan: Doing flows, processes ,triggers and tests. Changed data model a bit later so had to reconfigure some things because of that so slight roadblock there but other than that almost done with the project and then need to do some slides.
+
+Milan: Pretty close to completing the functionality for my project 0. Just have a trigger and some flows to complete and then I can focus on my project presentation. The one roadblock I had was trying to test out my approval process which had 3 steps because I had to login as other users but only two users can have a salesforce license active at one point. 
+
+Jawad: Focused on security last night to make sure it was built out. Had a roadblock with licenses. Need to develop some triggers, flows and processes tonight to finish the project. No big roadblocks just struggling a bit to make triggers for the project.
+
+
+Rafael:  
+Roadblock with testing the trigger, wont run the trigger when trying from the test but does it from the UI side of salesforce.  Finishing up process builder and building out some last things within the project 0. 
+
+
+
+
+
+
+
