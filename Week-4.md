@@ -3,7 +3,7 @@
 Evan: Finished validation rules over the weekend, also started triggers and added process automation to the backlog. roadblock was mostly due to time crunch and needing to split time between working on Project0 and studying new material
 
 
-Milan: 
+Milan: Built out some triggers along with some tests although still have to get one or two more triggers and make sure the tests are a bit more extensive. Started out making some slides for the presentation and organizing how I'll present. No major roadblocks over the weekend.
 
 
 Jawad: Went for a deep dive for security and triggers. Had a roadblock with the user licence but the team helped me figure it out. Getting started with Flows and Processes and testing. A partial roadblock might be setting up proper tests or doing specific complex actions with flows and processes
