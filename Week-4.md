@@ -31,12 +31,16 @@ Roadblock with testing the trigger, wont run the trigger when trying from the te
 7/21/21
 
 Monday Team Presentation
-     Heroku about 6-7 minutes , External Email Apps about 3-4 minutes
+     Heroku about 6-7 minutes , External Email Apps about 2-3 minutes
      Heroku
-       What is Heroku? ~ 1-2 minutes
-       What is Dyno?  ~ 1 minute
-       Languages and databases supported by heroku? ~ 1 minute
+       What is Heroku? ~ 2-3 minutes - Jawad's Topic 
+       What is Dyno?  ~ 1-2 minute   -Evan's Topic
+       Languages and databases supported by Heroku? ~ 2 minute   - Rafael 
+           More in depth on databases supported 
 
-    External Email Apps  
-      How can we  integrate them  within  
+    External Email Apps  - Milan's Topic 
+      How can we  integrate them  within  Salesforce? ~ 1 minute  
+      What features does that integration provide? ~ 1 minute  
 
+
+    Questions? Ask Harvey about this.
