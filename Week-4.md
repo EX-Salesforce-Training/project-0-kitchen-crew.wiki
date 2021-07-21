@@ -26,6 +26,9 @@ Rafael:
 Roadblock with testing the trigger, wont run the trigger when trying from the test but does it from the UI side of salesforce.  Finishing up process builder and building out some last things within the project 0. 
 
 
+7/21/21
+
+
 
 
 
