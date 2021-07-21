@@ -26,11 +26,17 @@ Rafael:
 Roadblock with testing the trigger, wont run the trigger when trying from the test but does it from the UI side of salesforce.  Finishing up process builder and building out some last things within the project 0. 
 
 
+
+
 7/21/21
 
+Monday Team Presentation
+     Heroku about 6-7 minutes , External Email Apps about 3-4 minutes
+     Heroku
+       What is Heroku? ~ 1-2 minutes
+       What is Dyno?  ~ 1 minute
+       Languages and databases supported by heroku? ~ 1 minute
 
-
-
-
-
+    External Email Apps  
+      How can we  integrate them  within  
 
