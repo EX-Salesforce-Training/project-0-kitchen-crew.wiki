@@ -44,3 +44,15 @@ Monday Team Presentation
 
 
     Questions? Ask Harvey about this.
+
+7/22/21
+
+    Standup: 
+
+Jawad: Learned HTML and did some trailhead on sfdx. No roadblocks
+
+Milan: Started some trailheads on sfdx and started learning about the topics for monday's presentation. No roadblocks.
+
+Rafael: Worked on getting the scratch org too work. Looked into the heroku topics that he'll be presenting on.
+ 
+Evan: Looked up some information about the heroku presentation to get more familiar for the presentation. No roadblocks.
