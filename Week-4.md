@@ -56,3 +56,13 @@ Milan: Started some trailheads on sfdx and started learning about the topics for
 Rafael: Worked on getting the scratch org too work. Looked into the heroku topics that he'll be presenting on.
  
 Evan: Looked up some information about the heroku presentation to get more familiar for the presentation. No roadblocks.
+
+
+Standup: 
+Evan: Did some trailheads on reports, dashboards, sales and service cloud and looked at the assessment prompts for those topics to prepare for the exam later today. Started playing around with sfdx and vs code. No roadblocks.
+
+Jawad: Reviewed for the assessment today. Did some sfdx testing with vs code. No roadblocks.
+
+Milan: Looked at Monday's lecture recording for the dashboards and reports. Connected my playground to the vs code and started testing some things like adding a custom object to my org and then retrieving it to my vs code app and then pushing that code to Github. Did everything successfully.
+
+Rafael: Worked on getting ready for the assessments and started using vs code, pulling a custom object through manifest onto his local machine. No roadblocks.
