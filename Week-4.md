@@ -58,6 +58,8 @@ Rafael: Worked on getting the scratch org too work. Looked into the heroku topic
 Evan: Looked up some information about the heroku presentation to get more familiar for the presentation. No roadblocks.
 
 
+7/23/21
+
 Standup: 
 Evan: Did some trailheads on reports, dashboards, sales and service cloud and looked at the assessment prompts for those topics to prepare for the exam later today. Started playing around with sfdx and vs code. No roadblocks.
 
