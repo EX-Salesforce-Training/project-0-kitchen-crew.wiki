@@ -1,0 +1,10 @@
+7/26/21
+
+Milan: Did some trailheads over the weekend and took my first practice exam for the admin certification so I could get a baseline and see what I need to study more. Also worked on the presentation for today with the entire group. No roadblocks.
+
+Jawad:  Did some studying for the exams we have today on javascript, css, and visualforce. Also did some trailhead work for the admin certification. Practiced the heroku presentation with the group. No roadblocks.
+
+Evan: Did some trailheads, researched Heroku and worked on presentation slides. Went through a trail-mix for the admin certification, planning on taking the practice exam this week. Practiced our heroku presentation. No roadblocks.
+
+Rafael: Studied for the Visualforce exam today and did some trailheads in preparation for the admin certification exam. Practiced the heroku presentation with the group. No roadblocks.
+
