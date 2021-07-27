@@ -8,3 +8,13 @@ Evan: Did some trailheads, researched Heroku and worked on presentation slides. 
 
 Rafael: Studied for the Visualforce exam today and did some trailheads in preparation for the admin certification exam. Practiced the heroku presentation with the group. No roadblocks.
 
+
+7/27/21
+
+Milan: Did a bunch of trailheads yesterday after taking another practice exam for the certification. Made a plan to do lots of trailheads every night until I take the certification exam. No roadblocks.
+
+Jawad: Took the practice exam last night and also did a couple trailhead exercises. No roadblocks.
+
+Evan: Did a practice exam and then did some trailheads during the night. No roadblocks. 
+
+Rafael: Did the practice exam last night and also worked on trailheads for a little bit. No roadblocks.
