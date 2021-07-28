@@ -18,3 +18,13 @@ Jawad: Took the practice exam last night and also did a couple trailhead exercis
 Evan: Did a practice exam and then did some trailheads during the night. No roadblocks. 
 
 Rafael: Did the practice exam last night and also worked on trailheads for a little bit. No roadblocks.
+
+7/28/21
+
+Evan: Studied trailheads specifically for the adm certification, and looked into git a little bit to learn the best practices. No roadblocks.
+
+Jawad: Studied for the adm certification exam by doing some trailheads. No roadblocks.
+
+Rafael: Looked more into lightning building trailheads to learn more about that. No roadblocks.
+
+Milan: Didn't have too much time yesterday to do extra work but I went through some trailheads, learned more about reports and dashboards. No roadblocks.
