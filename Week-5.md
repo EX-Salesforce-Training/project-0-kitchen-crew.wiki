@@ -21,7 +21,7 @@ Rafael: Did the practice exam last night and also worked on trailheads for a lit
 
 7/28/21
 
-Evan: Studied trailheads specifically for the adm certification, and looked into git a little bit to learn the best practices. No roadblocks.
+Evan: Studied trailheads specifically for the adm certification, and looked into git a little bit to learn the best practices. One roadblock was having some difficulty merging branches in our github.
 
 Jawad: Studied for the adm certification exam by doing some trailheads. No roadblocks.
 
