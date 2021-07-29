@@ -28,3 +28,13 @@ Jawad: Studied for the adm certification exam by doing some trailheads. No roadb
 Rafael: Looked more into lightning building trailheads to learn more about that. No roadblocks.
 
 Milan: Didn't have too much time yesterday to do extra work but I went through some trailheads, learned more about reports and dashboards. No roadblocks.
+
+7/29/21
+
+Evan: Worked on a superbadge for reports and dashboards mainly. No roadblocks.
+
+Jawad: Reviewing for the adm cert through focus on force mainly but also looking at some trailheads. No roadblocks.
+
+Rafael: Did some practice exams to study for the adm cert. No roadblocks.
+
+Milan: Worked on some trailheads for object management and business automation since that was what I needed to work on the most.
