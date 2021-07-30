@@ -38,3 +38,13 @@ Jawad: Reviewing for the adm cert through focus on force mainly but also looking
 Rafael: Did some practice exams to study for the adm cert. No roadblocks.
 
 Milan: Worked on some trailheads for object management and business automation since that was what I needed to work on the most.
+
+7/30/21
+
+Evan: Working on a visualforce page for pricebooks and trying to make it paginated and expanding the functionality of it.
+
+Jawad: Need to implement pagination to the page he's working on and wants to use re-rendering to get to different parts of the page.
+
+Rafael: Working on a visualforce page for leads and did some trailhead in preparation for the admin certification.
+
+Milan: Learned more about visualforce and went back over some of the code that Jared showed us to better understand wrapper classes and showing more info on a single table. Went over some trailheads. No roadblocks.
